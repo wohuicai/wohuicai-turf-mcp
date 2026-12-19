@@ -1,0 +1,9 @@
+# Smithery configuration for the WOHUICAI Artificial Grass MCP server.
+# This is a remote (hosted) MCP server: no local command or API key is required.
+# Smithery listing URL to submit: https://mcp.wohuicai.com/mcp
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false

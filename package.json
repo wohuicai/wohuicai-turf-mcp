@@ -1,0 +1,17 @@
+{
+  "name": "wohuicai-artificial-grass-mcp",
+  "version": "1.0.0",
+  "description": "Public read-only MCP server for WOHUICAI artificial grass wholesale export catalog, container loading estimates and inquiry preparation. Prices are quoted per specification on inquiry.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "npm run build && node test/smoke.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "esbuild src/worker.ts --bundle --platform=node --format=esm --outfile=dist/worker.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
