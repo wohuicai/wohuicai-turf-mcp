@@ -75,3 +75,8 @@ JSON-RPC dispatch + HTTP routes), `test/smoke.mjs` (protocol smoke test, 18 asse
 ## License
 
 MIT. Catalog data © Jining Huicai Trading Co., Ltd.
+
+## Glama
+
+[![wohuicai/wohuicai-turf-mcp MCP server](https://glama.ai/mcp/servers/@wohuicai/wohuicai-turf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@wohuicai/wohuicai-turf-mcp)
+
