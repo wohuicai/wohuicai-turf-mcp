@@ -1,0 +1,8 @@
+{
+  "name": "com.wohuicai/wohuicai-turf-mcp",
+  "description": "Artificial grass wholesale catalog, container-load estimates and B2B inquiry tools.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/wohuicai/wohuicai-turf-mcp", "source": "github" },
+  "websiteUrl": "https://www.wohuicai.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.wohuicai.com/mcp" }]
+}
