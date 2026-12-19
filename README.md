@@ -76,6 +76,13 @@ JSON-RPC dispatch + HTTP routes), `test/smoke.mjs` (protocol smoke test, 18 asse
 
 MIT. Catalog data © Jining Huicai Trading Co., Ltd.
 
+## Remote access (no install)
+This is a public remote MCP server (Streamable HTTP). Add it to any MCP client with:
+```json
+{ "mcpServers": { "wohuicai-turf": { "url": "https://mcp.wohuicai.com/mcp" } } }
+```
+No API key is required for the public catalog data. Tools: company overview, 22 turf series, container-load estimates, trade terms, FAQ and inquiry preparation.
+
 ## Glama
 
 [![wohuicai/wohuicai-turf-mcp MCP server](https://glama.ai/mcp/servers/@wohuicai/wohuicai-turf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@wohuicai/wohuicai-turf-mcp)
